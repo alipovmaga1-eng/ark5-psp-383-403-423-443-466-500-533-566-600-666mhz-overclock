@@ -18,10 +18,31 @@ Patch for [PSP-Arkfive/ARK-5](https://github.com/PSP-Arkfive/ARK-5) that raises 
 
 ## Install (PSP)
 
-1. Backup your current `ms0:/PSP/SAVEDATA/ARK_01234/FLASH0.ARK`.
-2. Copy `build/FLASH0.ARK` to `ms0:/PSP/SAVEDATA/ARK_01234/FLASH0.ARK`.
-3. If ARK is installed via cIPL/flash0, reinstall/update ARK so flash0 gets the new FLASH0.ARK.
-4. Full reboot PSP, then check **Settings -> ARK/CFW Settings -> CPU Clock in Game**.
+### What you need
+- A PSP with ARK-5 installed (FasterARK/cIPL/Infinity etc.)
+- USB cable / Memory Stick reader
+- File from this repo: `build/FLASH0.ARK`
+
+### Steps
+
+1. **Backup first**
+   - Copy your current `ms0:/PSP/SAVEDATA/ARK_01234/FLASH0.ARK` somewhere safe (rename to `FLASH0.ARK.bak`).
+
+2. **Copy the patched file**
+   - Download/copy `build/FLASH0.ARK` from this repo.
+   - Put it into: `ms0:/PSP/SAVEDATA/ARK_01234/FLASH0.ARK` (replace the old one).
+
+3. **If you use cIPL / flash0 install (important)**
+   - Replacing the file in SAVEDATA is not enough by itself.
+   - Run FasterARK installer again (or your ARK updater) so it reinstalls/updates ARK to flash0 with the new `FLASH0.ARK`.
+   - Then fully power off the PSP and turn it on.
+
+4. **Check it**
+   - On XMB go to: **Settings -> ARK/CFW Settings -> CPU Clock in Game**.
+   - You should see: `466(OC), 500(OC), 533(OC), 566(OC), 600(OC), 633(OC), 666(OC)`.
+
+### Rollback
+- If something goes wrong, replace `FLASH0.ARK` with your backup and reinstall/update ARK again.
 
 ## Warning
 
