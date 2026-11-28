@@ -1,0 +1,20 @@
+diff --git c/Users/W1zaRd/AppData/Local/Temp/ark5_src/ARK-5-main/XMBControl/src/xmbpatch.c "e/\320\267\320\260\320\263\321\200\321\203\320\267\320\272\320\270/ARK-5-main/XMBControl/src/xmbpatch.c"
+index 2a5789f..9aa8a6a 100644
+--- c/Users/W1zaRd/AppData/Local/Temp/ark5_src/ARK-5-main/XMBControl/src/xmbpatch.c
++++ "e/\320\267\320\260\320\263\321\200\321\203\320\267\320\272\320\270/ARK-5-main/XMBControl/src/xmbpatch.c"
+@@ -178,7 +178,14 @@ char* clock_settings[] = {
+     "383(OC)",
+     "403(OC)",
+     "423(OC)",
+-    "443(OC)"
++    "443(OC)",
++    "466(OC)",
++    "500(OC)",
++    "533(OC)",
++    "566(OC)",
++    "600(OC)",
++    "633(OC)",
++    "666(OC)"
+ };
+ 
+ char* overclockvalues_settings[] = {

@@ -1,0 +1,22 @@
+diff --git c/Users/W1zaRd/AppData/Local/Temp/ark5_src/ARK-5-main/SystemControl/src/settings.c "e/\320\267\320\260\320\263\321\200\321\203\320\267\320\272\320\270/ARK-5-main/SystemControl/src/settings.c"
+index 6ac5556..6a7991f 100644
+--- c/Users/W1zaRd/AppData/Local/Temp/ark5_src/ARK-5-main/SystemControl/src/settings.c
++++ "e/\320\267\320\260\320\263\321\200\321\203\320\267\320\272\320\270/ARK-5-main/SystemControl/src/settings.c"
+@@ -30,6 +30,17 @@
+ #include "rebootex.h"
+ #include "config.h"
+ 
++#ifndef CPU_BUS_CLOCK_466
++#define CPU_BUS_CLOCK_466 9
++#define CPU_BUS_CLOCK_500 10
++#define CPU_BUS_CLOCK_533 11
++#define CPU_BUS_CLOCK_566 12
++#define CPU_BUS_CLOCK_600 13
++#define CPU_BUS_CLOCK_633 14
++#define CPU_BUS_CLOCK_666 15
++#endif
++
++
+ 
+ 
+ extern ARKConfig ark_config;

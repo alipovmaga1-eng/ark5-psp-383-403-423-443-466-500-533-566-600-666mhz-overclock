@@ -1,0 +1,13 @@
+diff --git c/Users/W1zaRd/AppData/Local/Temp/ark5_src/ARK-5-main/Compat/PSP/include/overclock.h "e/\320\267\320\260\320\263\321\200\321\203\320\267\320\272\320\270/ARK-5-main/Compat/PSP/include/overclock.h"
+index c92e8c8..2788ac6 100644
+--- c/Users/W1zaRd/AppData/Local/Temp/ark5_src/ARK-5-main/Compat/PSP/include/overclock.h
++++ "e/\320\267\320\260\320\263\321\200\321\203\320\267\320\272\320\270/ARK-5-main/Compat/PSP/include/overclock.h"
+@@ -2,7 +2,7 @@
+ #define OVERCLOCK_H
+ 
+ #define    DEFAULT_FREQUENCY        333
+-#define    MAX_ALLOWED_FREQUENCY    483
++#define    MAX_ALLOWED_FREQUENCY    666
+ 
+ extern int currFreq, targetFreq;
+ extern void (*origSetClockFrequency)(int cpu, int bus);
