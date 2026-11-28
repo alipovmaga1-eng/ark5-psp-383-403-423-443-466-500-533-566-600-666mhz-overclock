@@ -1,5 +1,7 @@
 ﻿# ARK-5 666MHz Overclock Patch (PSP)
 
+![Preview](preview.jpg)
+
 Patch for [PSP-Arkfive/ARK-5](https://github.com/PSP-Arkfive/ARK-5) that raises PSP CPU overclock limit from **483MHz** to **666MHz** and adds selectable clock steps in ARK XMB settings.
 
 ## What changed
