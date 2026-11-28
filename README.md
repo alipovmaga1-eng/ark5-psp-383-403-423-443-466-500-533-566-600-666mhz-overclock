@@ -18,7 +18,13 @@ Patch for [PSP-Arkfive/ARK-5](https://github.com/PSP-Arkfive/ARK-5) that raises 
 
 ## Install (PSP)
 
-### What you need
+### Quick install (easiest)
+1. Download `ARK-666-PSP-install.zip` from this repo.
+2. Extract it to the **root** of your PSP memory stick (`ms0:/`) - it will put `FLASH0.ARK` into `PSP/SAVEDATA/ARK_01234/`.
+3. If you use cIPL/flash0 install, run FasterARK/ARK updater again to update flash0, then fully reboot PSP.
+4. Check: **Settings -> ARK/CFW Settings -> CPU Clock in Game** -> you should see up to `666(OC)`.
+
+### Manual install
 - A PSP with ARK-5 installed (FasterARK/cIPL/Infinity etc.)
 - USB cable / Memory Stick reader
 - File from this repo: `build/FLASH0.ARK`
